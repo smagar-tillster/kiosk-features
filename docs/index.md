@@ -4,6 +4,9 @@ title: Kiosk Menu Service Documentation
 nav_order: 1
 ---
 
+<!-- Include Mermaid support -->
+{% include mermaid.html %}
+
 # Kiosk Menu Service Documentation
 
 Welcome to the comprehensive documentation for the Kiosk Menu Service - a robust Java-based REST API service that provides menu data management, pricing, and product availability functionality for kiosk systems.

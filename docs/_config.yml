@@ -5,6 +5,18 @@ description: Comprehensive documentation for the Tillster Kiosk Menu Service - a
 # Build settings
 remote_theme: just-the-docs/just-the-docs
 
+# Enable Mermaid support
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+
 # Color scheme
 color_scheme: light
 
@@ -38,6 +50,10 @@ markdown: kramdown
 # Plugins
 plugins:
   - jekyll-seo-tag
+
+# Mermaid configuration
+mermaid:
+  src: 'https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js'
 
 # SEO settings
 lang: en-US

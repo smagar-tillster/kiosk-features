@@ -1,0 +1,73 @@
+---
+layout: default
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title | default: site.title }}</title>
+    
+    <!-- Mermaid.js -->
+    <script src="https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            mermaid.initialize({
+                startOnLoad: true,
+                theme: 'default',
+                themeVariables: {
+                    primaryColor: '#0366d6',
+                    primaryTextColor: '#24292f',
+                    primaryBorderColor: '#d1d9e0',
+                    lineColor: '#656d76',
+                    secondaryColor: '#f6f8fa',
+                    tertiaryColor: '#ffffff'
+                },
+                flowchart: {
+                    useMaxWidth: true,
+                    htmlLabels: true
+                },
+                sequence: {
+                    useMaxWidth: true,
+                    wrap: true
+                },
+                er: {
+                    useMaxWidth: true
+                }
+            });
+        });
+    </script>
+    
+    <style>
+        /* Mermaid diagram styling */
+        .mermaid {
+            text-align: center;
+            margin: 20px 0;
+            background-color: #ffffff;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            padding: 16px;
+            overflow-x: auto;
+        }
+        
+        /* Dark mode support for diagrams */
+        @media (prefers-color-scheme: dark) {
+            .mermaid {
+                background-color: #0d1117;
+                border-color: #30363d;
+            }
+        }
+        
+        /* Responsive diagram container */
+        .diagram-container {
+            width: 100%;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    {{ content }}
+</body>
+</html>
