@@ -60,6 +60,7 @@ graph TB
 - Menu caching and optimization
 - Multi-language menu support
 - Day-part specific menu filtering
+--
 
 ### 💰 Pricing Integration
 - Multi-POS system pricing support (NCR Aloha, Micros, Simphony, etc.)
