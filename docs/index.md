@@ -2,7 +2,7 @@
 layout: default
 title: Kiosk Menu Service Documentation
 nav_order: 1
----
+-----
 
 <!-- Include Mermaid support -->
 {% include mermaid.html %}
